@@ -8,3 +8,5 @@ data/chroma/
 data/documents/*
 !data/documents/.gitkeep
 .DS_Store
+data/unimind.db
+data/uploads/
